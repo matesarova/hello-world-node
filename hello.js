@@ -1,1 +1,1 @@
-console.log("Hello, world! Ahoj světe!");
+console.log("Hello, git! Ahoj gite!");
