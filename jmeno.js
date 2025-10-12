@@ -1,5 +1,5 @@
 function pozdrav(Martino) {
-    return "Ciao, " + Martino + "!";
+    return "Ciao,Ciao, " + Martino + "!";
 }
 
 console.log(pozdrav("Martino")); // Ahoj, Martino!
